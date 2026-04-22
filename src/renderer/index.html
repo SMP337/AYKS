@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AYKS</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="brand">
+        <div class="dot"></div>
+        <div class="text">
+          <div class="title">AYKS</div>
+          <div class="sub">2D prototype (Electron)</div>
+        </div>
+      </div>
+      <div class="right">
+        <div id="version" class="pill">v?</div>
+        <button id="applyUpdate" class="btn" hidden>Restart to update</button>
+      </div>
+    </header>
+
+    <main class="stage">
+      <canvas id="game" width="1280" height="720"></canvas>
+      <div class="hud">
+        <div class="hud-row">
+          <div class="hud-key">Move</div>
+          <div class="hud-val">Arrow keys / WASD</div>
+        </div>
+        <div class="hud-row">
+          <div class="hud-key">Dash</div>
+          <div class="hud-val">Shift</div>
+        </div>
+        <div class="hud-row">
+          <div class="hud-key">Goal</div>
+          <div class="hud-val">Grab the light orbs</div>
+        </div>
+        <div id="updateStatus" class="hud-status"></div>
+      </div>
+    </main>
+
+    <script src="./renderer.js"></script>
+  </body>
+</html>
+
